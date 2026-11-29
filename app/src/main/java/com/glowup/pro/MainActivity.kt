@@ -1,4 +1,4 @@
-      Column(Modifier.weight(1f)){
+Column(Modifier.weight(1f)){
        Text(e.name,fontWeight=FontWeight.SemiBold,fontSize=13.sp)
        Text("${e.sets} sets  •  ${e.reps}  •  rest ${if(e.rest==0)"self-paced" else "${e.rest}s"}",color=Muted,fontSize=10.sp)
       }
